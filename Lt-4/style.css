@@ -1,0 +1,47 @@
+body {
+
+    text-align: center;
+    background-color: whitesmoke;
+
+}
+
+.product {
+
+    display: inline-block;
+
+    width: 250px;
+
+    background-color: beige;
+
+    border: 2px solid black;
+
+    padding: 20px;
+
+    margin: 20px;
+
+    text-align: center;
+
+}
+
+.product:hover {
+
+   outline: 2px solid blue;
+   outline-offset: 5px;
+
+}
+
+img {
+
+    border-radius: 10px;
+
+}
+
+a {
+
+    text-decoration: none;
+
+    color: blue;
+
+    font-weight: bold;
+
+}

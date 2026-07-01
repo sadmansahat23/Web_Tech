@@ -1,0 +1,41 @@
+body {
+
+    margin: 0;
+
+}
+
+nav {
+
+    background-color: lightblue;
+
+    width: 100%;
+
+    padding: 15px;
+
+}
+
+nav a {
+
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: black;
+
+    background-color: white;
+
+    border: 1px solid black;
+
+    padding: 10px;
+
+    margin: 10px;
+
+}
+
+nav a:hover {
+
+    background-color: blue;
+
+    color: white;
+
+}
